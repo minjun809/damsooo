@@ -1,0 +1,6 @@
+{
+  "name": "소담 (Sodam)",
+  "description": "전통 원료, 동의보감 뷰티, 현대적 한복과 오행을 아름다운 인쇄 지면 스타일로 재해석한 에디토리얼 매거진 웹 컴패니언",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
